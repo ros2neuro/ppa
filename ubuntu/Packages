@@ -165,16 +165,16 @@ Homepage: https://index.ros.org/p/ros2neuro_decoder/#jazzy
 Description: Plugin-based decoding interfaces and runtime node for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-decoder-converters
-Version: 0.1.0-0noble
+Version: 0.1.1-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 95
+Installed-Size: 168
 Depends: pyqt5-dev, python3-numpy, python3-pyqt5, python3-pyqt5.qtsvg, python3-scipy, python3-sip-dev
-Filename: ./ros-jazzy-ros2neuro-decoder-converters_0.1.0-0noble_amd64.deb
-Size: 15050
-MD5sum: 2558017893eeaa8aadec1ce889ed6bf9
-SHA1: cb5eccb8dd8d5bb6b3e29f150a1683c640e10d20
-SHA256: 8f294b17aeca267e5fffb1f6d942faba9f6848b0e5db654af288984b188e4afc
+Filename: ./ros-jazzy-ros2neuro-decoder-converters_0.1.1-0noble_amd64.deb
+Size: 39590
+MD5sum: 6adc4111e0891eeb7f394aa922eb1f86
+SHA1: a1db9f5c5efa363e8b0214170da7b2ce4185f167
+SHA256: 1de93ce02eb474c927ae9cf8347be387707cc32cf0e6dd7736810b92e9a30f52
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_decoder_converters/#jazzy
@@ -261,16 +261,16 @@ Homepage: https://index.ros.org/p/ros2neuro_decoder_svm/#jazzy
 Description: SVM decoder plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-devel-test
-Version: 0.1.0-0noble
+Version: 0.1.1-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
 Installed-Size: 8758
 Depends: ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-launch-xml, ros-jazzy-ros2launch, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-acquisition-xdf, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-decoder-gaussian, ros-jazzy-ros2neuro-decoder-py, ros-jazzy-ros2neuro-decoder-qda, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-filters, ros-jazzy-ros2neuro-filters-butterworth, ros-jazzy-ros2neuro-filters-laplacian, ros-jazzy-ros2neuro-integrator, ros-jazzy-ros2neuro-integrator-buffer, ros-jazzy-ros2neuro-integrator-exponential, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-manager-asynchronous, ros-jazzy-ros2neuro-manager-synchronous, ros-jazzy-ros2neuro-processing-buffer, ros-jazzy-ros2neuro-processing-spectral, ros-jazzy-ros2neuro-recorder, ros-jazzy-ros2neuro-recorder-xdf, ros-jazzy-ros2neuro-visualizer
-Filename: ./ros-jazzy-ros2neuro-devel-test_0.1.0-0noble_amd64.deb
-Size: 7566878
-MD5sum: 0545b740718e1d58678ce0f7f6b3065a
-SHA1: 75d10b9d1e13ec3bdbf8b6af4b4e6905ad96aa69
-SHA256: c3b627e44900f936817929d00e21b357bf21723b2c12e581a5021cf89deabde4
+Filename: ./ros-jazzy-ros2neuro-devel-test_0.1.1-0noble_amd64.deb
+Size: 7566910
+MD5sum: 15bad86a86b8b4fcbf83e88151ee6f25
+SHA1: aeb84541bd6161d13ffee70bba42dc7d2180c40c
+SHA256: dfcfa3e52ebccca6f266d8c1b58c183d6cdcea64812add00c51d865caa7c4f72
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_devel_test/#jazzy
@@ -614,16 +614,16 @@ Homepage: https://index.ros.org/p/ros2neuro_processing_buffer/#jazzy
 Description: Sliding-window buffer node: publishes the last N filtered samples as a NeuroFeature time series
 
 Package: ros-jazzy-ros2neuro-processing-spectral
-Version: 0.1.0-0noble
+Version: 0.1.1-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 772
 Depends: libc6 (>= 2.34), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-ament-index-python, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-filters-blackman, ros-jazzy-ros2neuro-filters-flattop, ros-jazzy-ros2neuro-filters-hamming, ros-jazzy-ros2neuro-filters-hann, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-processing-spectral_0.1.0-0noble_amd64.deb
-Size: 164396
-MD5sum: bfd10398c2f5531d40e4f0f09b660f70
-SHA1: e3afce5718ca1f428a5fae72dee1b2c6a4b7631e
-SHA256: f297e9d4beafd7bffa41bc690f0d3c08d240ea364847aca01109a69ed960bdc0
+Filename: ./ros-jazzy-ros2neuro-processing-spectral_0.1.1-0noble_amd64.deb
+Size: 164534
+MD5sum: 27e24545a95ea023bd826e0033fa703f
+SHA1: 3f895dc55e6b489dd6bc0e4187c9e2c9e1e58f99
+SHA256: 34b4debfc5041e4127444c0fa24b8da741e567efbd6220bdcef177b9e2ddd226
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_processing_spectral/#jazzy
