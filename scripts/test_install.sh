@@ -26,7 +26,12 @@ else
     echo "deb [signed-by=/etc/apt/trusted.gpg.d/ros2neuro-key.gpg] file:///repo ./" > /etc/apt/sources.list.d/ros2neuro.list
 fi
 apt-get update 2>&1 | grep -iE "ros2neuro|/repo|err|warn" || true
-apt-get install -y ros-jazzy-ros2neuro-full 2>&1 | tail -3
+# the Ubuntu mirrors sometimes list a package that is not downloadable yet (404 while a security update is being published): try again after a new update
+for attempt in 1 2 3; do
+    apt-get install -y ros-jazzy-ros2neuro-full 2>&1 | tail -3
+    dpkg -s ros-jazzy-ros2neuro-full >/dev/null 2>&1 && break
+    echo "== install failed (attempt $attempt): updating the index and trying again"; sleep 20; apt-get update -qq || true
+done
 apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 >/dev/null
 
 set +u; source /opt/ros/jazzy/setup.bash
