@@ -251,10 +251,10 @@ Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
 Installed-Size: 8708
 Depends: pyqt5-dev, python3-numpy, python3-pyqt5, python3-pyqt5.qtsvg, python3-scipy, python3-sip-dev
 Filename: ./ros-jazzy-ros2neuro-decoder-converters_0.2.0-0noble_amd64.deb
-Size: 7589712
-MD5sum: 0e34b8fc6fef7785f59fe1f82058840e
-SHA1: 7405856a4afc3496ec50ceeb73f2305f315dc141
-SHA256: 2e0704da8ea1c6b79a9482e60c9fce6196571eae21350e70b0575d2427856f22
+Size: 7589904
+MD5sum: 3e4aedc11da0f6116234769c345f7f55
+SHA1: 7d5e07f2d82827e88e73fa322bfbdf7f725948e3
+SHA256: 574c549f2cec3d9ccd6b93c7ec16176cbaf85a74713fbb2f7912d7f58b28bc5f
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_decoder_converters/#jazzy
@@ -344,13 +344,13 @@ Package: ros-jazzy-ros2neuro-devel-test
 Version: 0.3.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 16829
+Installed-Size: 16875
 Depends: ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-launch-xml, ros-jazzy-rclpy, ros-jazzy-ros2launch, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-acquisition-xdf, ros-jazzy-ros2neuro-control, ros-jazzy-ros2neuro-control-feedback, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-decoder-braindecode, ros-jazzy-ros2neuro-decoder-gaussian, ros-jazzy-ros2neuro-decoder-lda, ros-jazzy-ros2neuro-decoder-qda, ros-jazzy-ros2neuro-decoder-sklearn, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-filters, ros-jazzy-ros2neuro-filters-blackman, ros-jazzy-ros2neuro-filters-butterworth, ros-jazzy-ros2neuro-filters-car, ros-jazzy-ros2neuro-filters-dc, ros-jazzy-ros2neuro-filters-flattop, ros-jazzy-ros2neuro-filters-hamming, ros-jazzy-ros2neuro-filters-hann, ros-jazzy-ros2neuro-filters-laplacian, ros-jazzy-ros2neuro-integrator, ros-jazzy-ros2neuro-integrator-buffer, ros-jazzy-ros2neuro-integrator-exponential, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-manager-asynchronous, ros-jazzy-ros2neuro-manager-synchronous, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-processing, ros-jazzy-ros2neuro-processing-buffer, ros-jazzy-ros2neuro-processing-fbcsp, ros-jazzy-ros2neuro-processing-spectral, ros-jazzy-ros2neuro-recorder, ros-jazzy-ros2neuro-recorder-xdf, ros-jazzy-ros2neuro-visualizer
 Filename: ./ros-jazzy-ros2neuro-devel-test_0.3.0-0noble_amd64.deb
-Size: 14078480
-MD5sum: e9f98d9f64c4f772e5d8b8da0eb2f1cb
-SHA1: ef86b47527c90e7bbd7725508f8f29801cd268a6
-SHA256: 08e25613999f4c2c1509822a6106a738155b9ff8d66a9b3aa1e7d002b62532e5
+Size: 14085670
+MD5sum: 0cc587308652cb716bcd80612dc5acfa
+SHA1: db40ecf156e12166d93af4e9c090940468fe40e0
+SHA256: 745c9ada194dcb12c7f9ff58890efbe3dde9aeae6548ed95306e340b9aeff44e
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_devel_test/#jazzy
