@@ -53,625 +53,737 @@ Description: 2D graphics library for BCI feedback (runtime)
  libraries neurodraw and neurochrono.
 
 Package: ros-jazzy-ros2neuro-acquisition
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 559
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-visualizer, ros-jazzy-std-srvs
-Filename: ./ros-jazzy-ros2neuro-acquisition_0.1.0-0noble_amd64.deb
-Size: 157978
-MD5sum: a75c6dce84e0ed16b1c0f7b741527b50
-SHA1: bf30ed2cf55e9718b2d34c57bb97f419c6576e33
-SHA256: 423db6f207bd1f8ceeaf647887f2bbb25ace907fad8bf09dd17162980fa9a823
+Filename: ./ros-jazzy-ros2neuro-acquisition_0.2.0-0noble_amd64.deb
+Size: 158252
+MD5sum: 06b9baafd3855953908353445727d4c3
+SHA1: 0aa3ffc59e644a7e09133591a08c438062dd1bee
+SHA256: abe91dc681e061365c52b822ee2682101ec142ee99f42a10aa41dd384df9a590
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_acquisition/#jazzy
 Description: Core acquisition node and device plugin interface for ros2neuro.
 
+Package: ros-jazzy-ros2neuro-acquisition-antneuro
+Version: 0.3.0-0noble
+Architecture: amd64
+Maintainer: "ltonin" <luca.tonin@dei.unipd.it>
+Installed-Size: 246
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-visualizer
+Filename: ./ros-jazzy-ros2neuro-acquisition-antneuro_0.3.0-0noble_amd64.deb
+Size: 68664
+MD5sum: da640398519615b67c4a5700ab148b64
+SHA1: ef195f80e39ecbf8c758b0765637fc18e9a87ab5
+SHA256: 93dd2cd62b68f55875fe2f8c15f734c8ca34c9b143bc7c4d9faebb89bc470e51
+Section: misc
+Priority: optional
+Homepage: https://index.ros.org/p/ros2neuro_acquisition_antneuro/#jazzy
+Description: Direct ANT Neuro eego acquisition backend for ros2neuro.
+
 Package: ros-jazzy-ros2neuro-acquisition-dummy
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 144
-Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-acquisition-dummy_0.1.0-0noble_amd64.deb
-Size: 30950
-MD5sum: 255a650e17a79b0ec155ff395ddb327a
-SHA1: db0c0691a430fd6f180da0a2e1c2d1b3fdbcd891
-SHA256: 490eb188e75c049a3ce7963b63ef583956f1751e3efdbf9110a2681d82989b61
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs
+Filename: ./ros-jazzy-ros2neuro-acquisition-dummy_0.2.0-0noble_amd64.deb
+Size: 31050
+MD5sum: 61270cdce071b6b060b55732b774ba76
+SHA1: 298b201e904e0caeeb65e5da071b73208a2c6dbf
+SHA256: c7ffa45cd29a2683c5bbf7d8d36ee421704956f1432828683842e1382f0abe73
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_acquisition_dummy/#jazzy
 Description: Dummy acquisition plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-acquisition-eegdev
-Version: 0.1.0-0noble
+Version: 0.3.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
-Installed-Size: 250
-Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libeegdev0t64, libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-acquisition-eegdev_0.1.0-0noble_amd64.deb
-Size: 66314
-MD5sum: e55746e7f56aedd8a113b83d0ddd7564
-SHA1: 01e143e4199a0d3427b52808ea91218c7fafdf33
-SHA256: 67730e2cdea5ecff9ebf7f40ae925752ffc1dda00edeff558871997d18814bf6
+Installed-Size: 252
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libeegdev0t64, libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), eegdev-plugins-free, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs
+Filename: ./ros-jazzy-ros2neuro-acquisition-eegdev_0.3.0-0noble_amd64.deb
+Size: 66832
+MD5sum: 630c182a0748ee228fd5c6bbac7ca942
+SHA1: 2f72bebf20a4db20d9af6552c177afa03e6c847f
+SHA256: e1f8994918f0c0a7f46360b8b2fcfd65b0756936f0171dc6827a6411b85e4a02
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_acquisition_eegdev/#jazzy
 Description: libeegdev-based plugin for ros2neuro_acquisition.
 
-Package: ros-jazzy-ros2neuro-acquisition-lsl
-Version: 0.1.0-0noble
+Package: ros-jazzy-ros2neuro-acquisition-gusbamp
+Version: 0.3.0-0noble
 Architecture: amd64
-Maintainer: "paolo" <paolo@todo.todo>
-Installed-Size: 221
-Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liblsl (= 1.16.2-noble), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-acquisition-lsl_0.1.0-0noble_amd64.deb
-Size: 58946
-MD5sum: c04aee217b74e00191fa2e8d1622e8e6
-SHA1: 68c330ad8f444941e67902e067edf956169fb8d4
-SHA256: dd88306993d12376a3db9dcb4d3a2a0a19a99be61c5b560e157b17309a278260
+Maintainer: "ltonin" <luca.tonin@dei.unipd.it>
+Installed-Size: 217
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-visualizer
+Filename: ./ros-jazzy-ros2neuro-acquisition-gusbamp_0.3.0-0noble_amd64.deb
+Size: 55604
+MD5sum: d9fcd22809c2c5c5b9c109a255991cac
+SHA1: 888217687d01f22bfb44e5c76c76fc97d4d0ae92
+SHA256: 44e3e89f94177ab5484e27d58305c90e564561d2f62d904d0a0c976c8af8460f
+Section: misc
+Priority: optional
+Homepage: https://index.ros.org/p/ros2neuro_acquisition_gusbamp/#jazzy
+Description: Direct g.tec g.USBamp acquisition backend for ros2neuro.
+
+Package: ros-jazzy-ros2neuro-acquisition-lsl
+Version: 0.3.0-0noble
+Architecture: amd64
+Maintainer: "Paolo Forin" <forin.paolo98@gmail.com>
+Installed-Size: 222
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liblsl (= 1.16.2-noble), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-visualizer
+Filename: ./ros-jazzy-ros2neuro-acquisition-lsl_0.3.0-0noble_amd64.deb
+Size: 59150
+MD5sum: c24f4bada7613507548b289828468f72
+SHA1: 2a892504952850a1c47a48a1e6d2205ab1d3310b
+SHA256: d90bae4037dd87d48ea4332852925f9b4cd6bc2fe25041bdc25d1994278b0e39
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_acquisition_lsl/#jazzy
-Description: ROS2Neuro acquisition plugin for Lab Streaming Layer (LSL)
+Description: Lab Streaming Layer (LSL) acquisition plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-acquisition-xdf
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@dei.unipd.it>
 Installed-Size: 238
-Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libxdffileio0t64 (>= 0.0), ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-acquisition-xdf_0.1.0-0noble_amd64.deb
-Size: 65882
-MD5sum: 575513b0176f8bfc3e4cdcb5384980c1
-SHA1: d876c5089fc0322370322ce29b152931555d8f8e
-SHA256: a683f78eab885ec296f8ab031a596bd840fc6e4626adb454c6294dc318fb764a
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libxdffileio0t64 (>= 0.0), ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-visualizer
+Filename: ./ros-jazzy-ros2neuro-acquisition-xdf_0.2.0-0noble_amd64.deb
+Size: 65926
+MD5sum: 870b6587bd55db969077e5a5cd2675d3
+SHA1: d1751ed29d144ab2ef0fcb0b8442cd27b6484924
+SHA256: d456b00babfcec82ec852fa5f35b6db174a3de91f1424aaa44f60f1668e7f312
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_acquisition_xdf/#jazzy
 Description: File acquisition backend for ros2neuro using xdffileio.
 
-Package: ros-jazzy-ros2neuro-data
-Version: 0.1.0-0noble
+Package: ros-jazzy-ros2neuro-control
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 182
+Installed-Size: 747
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-ros2neuro-control_0.2.0-0noble_amd64.deb
+Size: 186962
+MD5sum: 6b634f7414edfea91ddddb66ecc539f3
+SHA1: 6b32cefb0e75d2cc8d215e25ee3ffb601a0b591b
+SHA256: ee4af26db059b9528a0aef317ab9e6254c000bda2f76e57f6992efc18dd39385
+Section: misc
+Priority: optional
+Homepage: https://index.ros.org/p/ros2neuro_control/#jazzy
+Description: Parent class (plugin interface) and host node of the ros2neuro control layer: it reads the NeuroPrediction of the integrator and can reset the integrator.
+
+Package: ros-jazzy-ros2neuro-control-feedback
+Version: 0.2.0-0noble
+Architecture: amd64
+Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
+Installed-Size: 739
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-builtin-interfaces, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-control, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-ros2neuro-control-feedback_0.2.0-0noble_amd64.deb
+Size: 174328
+MD5sum: 2e993382a4f879e13c8f6f0b39d2a0ed
+SHA1: a758711a858cd357b6820ccfe89f37e3228ca1ee
+SHA256: 292e49e61a7efeb2f8c9e8f8c5831e35fbfcd05328c0b741aa46a7b0e762fe34
+Section: misc
+Priority: optional
+Homepage: https://index.ros.org/p/ros2neuro_control_feedback/#jazzy
+Description: Plugin of ros2neuro_control that drives the feedback: calibration with autopilot, evaluation and control with reset on threshold.
+
+Package: ros-jazzy-ros2neuro-data
+Version: 0.2.0-0noble
+Architecture: amd64
+Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
+Installed-Size: 183
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), ros-jazzy-ros2neuro-msgs, ros-jazzy-std-msgs
-Filename: ./ros-jazzy-ros2neuro-data_0.1.0-0noble_amd64.deb
-Size: 44384
-MD5sum: 4a19d80c37c9895236d0500dc59cb703
-SHA1: d6d509f1ec6de527fccb1f0dd7b0558e845ab872
-SHA256: 7080c45ad519771f56f86fb376649e5ab8a6ddcc5d8773d2dd29ceb5face64e6
+Filename: ./ros-jazzy-ros2neuro-data_0.2.0-0noble_amd64.deb
+Size: 44680
+MD5sum: eb0126aac9eecd345c4f5454910e7f0d
+SHA1: 9d61393fc6071bb131a7025ff7110f54edcf1e6b
+SHA256: b7f961667daf299671dd42d2a787d0c8a799efa0ae5819cbd5e17beaa80c5056
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_data/#jazzy
 Description: Runtime data structures and conversion utilities for building NeuroFrame messages in memory before publishing them as ros2neuro_msgs interfaces.
 
 Package: ros-jazzy-ros2neuro-decoder
-Version: 0.1.0-0noble
+Version: 0.3.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 843
+Installed-Size: 847
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), libyaml-cpp0.8 (>= 0.7.0), libyaml-cpp-dev, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-decoder_0.1.0-0noble_amd64.deb
-Size: 214390
-MD5sum: 8cfaf58ba31bc51b83aa0f918189d683
-SHA1: c5935bce5085ddd4bb6111ca2e1bb13e56ba8aab
-SHA256: 014d783171fd653f6eb3099715814ff6a723004d58ff615dd6cbe07f401d3f58
+Filename: ./ros-jazzy-ros2neuro-decoder_0.3.0-0noble_amd64.deb
+Size: 216382
+MD5sum: 55216341aac4aa8d6bb3eb2893de2ff3
+SHA1: 7162433be14c0dac6ec9769c3fdb9787aae8f5bd
+SHA256: 604e98b449a85debe79c8927150e3f156202af198a0b09325acb6818b17f54db
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_decoder/#jazzy
 Description: Plugin-based decoding interfaces and runtime node for ros2neuro.
 
+Package: ros-jazzy-ros2neuro-decoder-braindecode
+Version: 0.3.0-0noble
+Architecture: amd64
+Maintainer: "Paolo Forin" <forin.paolo98@gmail.com>
+Installed-Size: 673
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), python3-dev, python3-numpy, python3-yaml, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-msgs
+Filename: ./ros-jazzy-ros2neuro-decoder-braindecode_0.3.0-0noble_amd64.deb
+Size: 410884
+MD5sum: 7b1c44b83697d4fbeb01a28870ca8f67
+SHA1: 1cd7ab4b265185b60a389488643ee4d15fd3a87e
+SHA256: fa4bb6fd15ed43e1a00da93e814b81c200c2442853821498e36d6a5080f33e25
+Section: misc
+Priority: optional
+Homepage: https://index.ros.org/p/ros2neuro_decoder_braindecode/#jazzy
+Description: Decoder plugin for braindecode (PyTorch) models: runs them inside the C++ decoder node.
+
 Package: ros-jazzy-ros2neuro-decoder-converters
-Version: 0.1.1-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 168
+Installed-Size: 8708
 Depends: pyqt5-dev, python3-numpy, python3-pyqt5, python3-pyqt5.qtsvg, python3-scipy, python3-sip-dev
-Filename: ./ros-jazzy-ros2neuro-decoder-converters_0.1.1-0noble_amd64.deb
-Size: 39590
-MD5sum: 6adc4111e0891eeb7f394aa922eb1f86
-SHA1: a1db9f5c5efa363e8b0214170da7b2ce4185f167
-SHA256: 1de93ce02eb474c927ae9cf8347be387707cc32cf0e6dd7736810b92e9a30f52
+Filename: ./ros-jazzy-ros2neuro-decoder-converters_0.2.0-0noble_amd64.deb
+Size: 7589712
+MD5sum: 0e34b8fc6fef7785f59fe1f82058840e
+SHA1: 7405856a4afc3496ec50ceeb73f2305f315dc141
+SHA256: 2e0704da8ea1c6b79a9482e60c9fce6196571eae21350e70b0575d2427856f22
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_decoder_converters/#jazzy
 Description: Offline converters for ros2neuro decoder models.
 
 Package: ros-jazzy-ros2neuro-decoder-gaussian
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
 Installed-Size: 194
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-decoder-gaussian_0.1.0-0noble_amd64.deb
-Size: 45178
-MD5sum: 308c15115464b87269e4cfc071f8cf80
-SHA1: 3c520d99a3860a57a084e3bf845a4bf5c3e10c9a
-SHA256: 6a7cb807f86d357b2e835a961b655ca997322ac3c7698a7e0c41bd8eefd30196
+Filename: ./ros-jazzy-ros2neuro-decoder-gaussian_0.2.0-0noble_amd64.deb
+Size: 45188
+MD5sum: b8cfa41a58417beac82e79712bfcd090
+SHA1: eff06898140f5fa6be39b3d1d713e27eea3587ac
+SHA256: 164cd413d630f78ad4b8f79f74b4c788ead2fd156aa40416c89f1882862f9dd2
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_decoder_gaussian/#jazzy
 Description: Gaussian decoder plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-decoder-lda
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
 Installed-Size: 184
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-decoder-lda_0.1.0-0noble_amd64.deb
+Filename: ./ros-jazzy-ros2neuro-decoder-lda_0.2.0-0noble_amd64.deb
 Size: 43948
-MD5sum: 0ee017ee3e32ef93ee025f318c0a4553
-SHA1: 7743a277140462e7bf09db2930e621fe81c7837b
-SHA256: a6c597c0d96f57418f1973407483620ef12170c50831df82ffe7d828f1cce7e2
+MD5sum: 11a816259842da8bc47ce8df2f47ff54
+SHA1: 3f870d571a211a9c2549e53787b3237598c87e81
+SHA256: f4d520e3b721e23f09f5b22f20731a294563d8fd5786c872366929e05f38817f
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_decoder_lda/#jazzy
 Description: LDA decoder plugin for ros2neuro.
 
-Package: ros-jazzy-ros2neuro-decoder-py
-Version: 0.1.0-0noble
-Architecture: amd64
-Maintainer: "curtaz" <tommasocortecchia@gmail.com>
-Installed-Size: 7810
-Depends: ros-jazzy-rclpy, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-decoder-py_0.1.0-0noble_amd64.deb
-Size: 6766808
-MD5sum: 168df7751be9fce5bd29fc3c61030f2d
-SHA1: f4a0c60b2f9efe08cd6219b3b43e6225446da14c
-SHA256: 3b876f8daa568471f4e26b5fed78a02905f6e4920db84eec9fd9e9a8378665b8
-Section: misc
-Priority: optional
-Homepage: https://index.ros.org/p/ros2neuro_decoder_py/#jazzy
-Description: Python implementation EEG decoder for ROS2Neuro.
-
 Package: ros-jazzy-ros2neuro-decoder-qda
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
 Installed-Size: 184
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-decoder-qda_0.1.0-0noble_amd64.deb
-Size: 44292
-MD5sum: 678a819748a1b33c92085fffe220864d
-SHA1: 7070fddfb0b9ea7a1a7d17c5e04e91ba5a9c5a23
-SHA256: 1805e37b08aeb6686091530c1ecce414b6a7d9d0fa91fd63651245713d8fe53b
+Filename: ./ros-jazzy-ros2neuro-decoder-qda_0.2.0-0noble_amd64.deb
+Size: 44286
+MD5sum: 0512d8261ad7a64ece3ed56efd27bfcc
+SHA1: d93da352a6a7230ec66141b6f2042669628fe73e
+SHA256: aa51469d3c41a658fb057932ba66e4e642d42039196862d0d5dc7bf75f029be7
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_decoder_qda/#jazzy
 Description: QDA decoder plugin for ros2neuro.
 
+Package: ros-jazzy-ros2neuro-decoder-sklearn
+Version: 0.3.0-0noble
+Architecture: amd64
+Maintainer: "Paolo Forin" <forin.paolo98@gmail.com>
+Installed-Size: 1362
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), python3-dev, python3-numpy, python3-sklearn, python3-yaml, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-msgs
+Filename: ./ros-jazzy-ros2neuro-decoder-sklearn_0.3.0-0noble_amd64.deb
+Size: 841296
+MD5sum: 0e982ae115ed84bfeedb3b17af69f1e6
+SHA1: c4857b9a05a3887dbc6e233fb06da51acfc52b34
+SHA256: 0b92f57ac61f9db5e81fbc63bb830214b155ba2b37217bc2e830ce56621ede46
+Section: misc
+Priority: optional
+Homepage: https://index.ros.org/p/ros2neuro_decoder_sklearn/#jazzy
+Description: Decoder plugin for scikit-learn models (saved with skops): runs them inside the C++ decoder node.
+
 Package: ros-jazzy-ros2neuro-decoder-svm
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
 Installed-Size: 183
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-decoder-svm_0.1.0-0noble_amd64.deb
-Size: 43918
-MD5sum: a568df776bae38e036390a737aa5c608
-SHA1: df9385824ff368bd084dcab1011572c907e715f1
-SHA256: efa7486a409c79be9b4fa0a8377e3e10cf70409a37d0b7b981da0dbab0b43fd4
+Filename: ./ros-jazzy-ros2neuro-decoder-svm_0.2.0-0noble_amd64.deb
+Size: 43898
+MD5sum: 90b91b03a52c13baf51e59a6aef4daa9
+SHA1: 0223785792a2b4e40eda1579e42a20bdbce20f7c
+SHA256: 8aa5408c052c53992a7fd02fbcf9d46ca77e6b0a19546f1814d82a2169da8066
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_decoder_svm/#jazzy
 Description: SVM decoder plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-devel-test
-Version: 0.1.1-0noble
+Version: 0.3.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 8758
-Depends: ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-launch-xml, ros-jazzy-ros2launch, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-acquisition-xdf, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-decoder-gaussian, ros-jazzy-ros2neuro-decoder-py, ros-jazzy-ros2neuro-decoder-qda, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-filters, ros-jazzy-ros2neuro-filters-butterworth, ros-jazzy-ros2neuro-filters-laplacian, ros-jazzy-ros2neuro-integrator, ros-jazzy-ros2neuro-integrator-buffer, ros-jazzy-ros2neuro-integrator-exponential, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-manager-asynchronous, ros-jazzy-ros2neuro-manager-synchronous, ros-jazzy-ros2neuro-processing-buffer, ros-jazzy-ros2neuro-processing-spectral, ros-jazzy-ros2neuro-recorder, ros-jazzy-ros2neuro-recorder-xdf, ros-jazzy-ros2neuro-visualizer
-Filename: ./ros-jazzy-ros2neuro-devel-test_0.1.1-0noble_amd64.deb
-Size: 7566910
-MD5sum: 15bad86a86b8b4fcbf83e88151ee6f25
-SHA1: aeb84541bd6161d13ffee70bba42dc7d2180c40c
-SHA256: dfcfa3e52ebccca6f266d8c1b58c183d6cdcea64812add00c51d865caa7c4f72
+Installed-Size: 16829
+Depends: ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-launch-xml, ros-jazzy-rclpy, ros-jazzy-ros2launch, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-acquisition-xdf, ros-jazzy-ros2neuro-control, ros-jazzy-ros2neuro-control-feedback, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-decoder-braindecode, ros-jazzy-ros2neuro-decoder-gaussian, ros-jazzy-ros2neuro-decoder-lda, ros-jazzy-ros2neuro-decoder-qda, ros-jazzy-ros2neuro-decoder-sklearn, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-filters, ros-jazzy-ros2neuro-filters-blackman, ros-jazzy-ros2neuro-filters-butterworth, ros-jazzy-ros2neuro-filters-car, ros-jazzy-ros2neuro-filters-dc, ros-jazzy-ros2neuro-filters-flattop, ros-jazzy-ros2neuro-filters-hamming, ros-jazzy-ros2neuro-filters-hann, ros-jazzy-ros2neuro-filters-laplacian, ros-jazzy-ros2neuro-integrator, ros-jazzy-ros2neuro-integrator-buffer, ros-jazzy-ros2neuro-integrator-exponential, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-manager-asynchronous, ros-jazzy-ros2neuro-manager-synchronous, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-processing, ros-jazzy-ros2neuro-processing-buffer, ros-jazzy-ros2neuro-processing-fbcsp, ros-jazzy-ros2neuro-processing-spectral, ros-jazzy-ros2neuro-recorder, ros-jazzy-ros2neuro-recorder-xdf, ros-jazzy-ros2neuro-visualizer
+Filename: ./ros-jazzy-ros2neuro-devel-test_0.3.0-0noble_amd64.deb
+Size: 14078480
+MD5sum: e9f98d9f64c4f772e5d8b8da0eb2f1cb
+SHA1: ef86b47527c90e7bbd7725508f8f29801cd268a6
+SHA256: 08e25613999f4c2c1509822a6106a738155b9ff8d66a9b3aa1e7d002b62532e5
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_devel_test/#jazzy
 Description: Development launch files and example assets for ros2neuro motor imagery loops, plus hardware-free launchers (GDF replay) to test the whole manager/feedback chain.
 
 Package: ros-jazzy-ros2neuro-feedback
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 794
-Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-feedback_0.1.0-0noble_amd64.deb
-Size: 199792
-MD5sum: 93f7e117baccfaf49ad4031201115f1b
-SHA1: 224714820e2dd827a9089d519a4fb8e2de8b0e3a
-SHA256: e0aaa91fd312f0c85969a773a37869521836283ae2f0fbc6aa01c624e7133032
+Installed-Size: 1025
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs
+Filename: ./ros-jazzy-ros2neuro-feedback_0.2.0-0noble_amd64.deb
+Size: 229140
+MD5sum: 3f0280d15e85623b5bcbec37b9f697e2
+SHA1: 66617bf1bb615e716fc99fcfa426de21b7d4bff6
+SHA256: f05ea61195fe65c08c9c73f1696d7a4e91bb1015c0cacc42b180c7377bb207f8
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_feedback/#jazzy
-Description: Passive feedback core for ros2neuro: reads only the manager flow and drives a drawing plugin.
+Description: Passive feedback core for ros2neuro: hears the event bus (phases of the trials, outcome) and the flow of ros2neuro_control_feedback (values and thresholds), and drives a drawing plugin.
 
 Package: ros-jazzy-ros2neuro-feedback-bar
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 127
-Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libneurodraw2 (>= 2.0.0), libstdc++6 (>= 13.1), libneurodraw-dev, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-manager
-Filename: ./ros-jazzy-ros2neuro-feedback-bar_0.1.0-0noble_amd64.deb
-Size: 28216
-MD5sum: 5b2125139aace7104c9b491d5dfa7126
-SHA1: d2af7fbb95914d65f8918ea38b5d7595e0033cb1
-SHA256: b7120edddb30e7eaae4b68f589ec6b23afd2bdd644e5030dc9af0fdb5c4ecfe7
+Installed-Size: 128
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libneurodraw2 (>= 2.0.0), libstdc++6 (>= 13.1), libneurodraw-dev, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback
+Filename: ./ros-jazzy-ros2neuro-feedback-bar_0.2.0-0noble_amd64.deb
+Size: 28978
+MD5sum: 0b263288509efb63e8713bae75b88a29
+SHA1: a9c3a1075d7dabefcf8028acb3b760f5c90eafb3
+SHA256: 5b0a5ad5f658901d016d8ddc4f4ceb38d977e3d0d5f224e3a52481bd1ba4fbe4
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_feedback_bar/#jazzy
 Description: Bar drawing plugin (neurodraw only) for ros2neuro_feedback: one bar per classifier output.
 
 Package: ros-jazzy-ros2neuro-feedback-wheel
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 132
-Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libneurodraw2 (>= 2.0.0), libstdc++6 (>= 13.1), libneurodraw-dev, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-manager
-Filename: ./ros-jazzy-ros2neuro-feedback-wheel_0.1.0-0noble_amd64.deb
-Size: 28978
-MD5sum: 2745408d93cdf8e01c5daddae78ad84a
-SHA1: eb9d20fbaebae4a5154b5aca52c64842c94b0ec3
-SHA256: 5e7027ae8de7391eed048737bd3ed917e6c70c587c7be82ffe1f94e8a4e83a02
+Installed-Size: 136
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libneurodraw2 (>= 2.0.0), libstdc++6 (>= 13.1), libneurodraw-dev, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback
+Filename: ./ros-jazzy-ros2neuro-feedback-wheel_0.2.0-0noble_amd64.deb
+Size: 29136
+MD5sum: 416543e9786241cbf50c5cb905c37a46
+SHA1: 91d37bd4808b2a47245af060c37e8cfe8e6ef9fa
+SHA256: 42d6264fa26dc59a79e084c781654b9ef1df84becaede50192445feb5c461cfd
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_feedback_wheel/#jazzy
 Description: Wheel drawing plugin (neurodraw) for ros2neuro_feedback.
 
 Package: ros-jazzy-ros2neuro-filters
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 773
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-ament-index-python, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-filters_0.1.0-0noble_amd64.deb
-Size: 193468
-MD5sum: 40ff0c76377fb272868f6cd3de31e9b9
-SHA1: 43ff397531563a6caa4d0946487dba7613d4b8bf
-SHA256: a324ccf02ec441191913a70be1e8e969fa5c3872935be882b7b9f91ab8175e98
+Filename: ./ros-jazzy-ros2neuro-filters_0.2.0-0noble_amd64.deb
+Size: 193454
+MD5sum: 9f3665a9d1ce24a40cb7d51207e15667
+SHA1: 9938c5c49b8951eaf3c7c55941fda591b8e61bf1
+SHA256: 0d0dac0b7a0ecc98ccb775e89b20cd9cdc7f2348bd37accd9879dbb3d6f45856
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_filters/#jazzy
 Description: Core filter interface, filter chain, and ROS2 node for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-filters-blackman
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 109
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-filters
-Filename: ./ros-jazzy-ros2neuro-filters-blackman_0.1.0-0noble_amd64.deb
-Size: 20090
-MD5sum: 007ccc852e457c8074abb30fdc6e7bc9
-SHA1: 99b92bb09b21f6c7140527ccdfa0955e47a8620a
-SHA256: 28214e801fe43f66855935a513ec60da728274ba422021915a87bce07c0b4818
+Filename: ./ros-jazzy-ros2neuro-filters-blackman_0.2.0-0noble_amd64.deb
+Size: 20088
+MD5sum: e8ebcf537f5fa46eda2af6f5882fedc3
+SHA1: 35680bc221e959f2de8fab0b04e232898cb92538
+SHA256: e5ca1add1cf3e509b8e835bf5635ad4c78a81e74acf5170ee38eb3a8a3d0e89f
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_filters_blackman/#jazzy
 Description: Blackman window filter plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-filters-butterworth
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 17477
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), librtfilter1 (>= 1.0), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-filters
-Filename: ./ros-jazzy-ros2neuro-filters-butterworth_0.1.0-0noble_amd64.deb
-Size: 4567472
-MD5sum: 2759a3e7ce9866576e82aa63680671c0
-SHA1: 05b65b638f727e172a1f7d8ad9caa82415a49a27
-SHA256: 098d4358074e2a15d74fb998033c7bfef2ea7090bdca9cae8273432248f363e8
+Filename: ./ros-jazzy-ros2neuro-filters-butterworth_0.2.0-0noble_amd64.deb
+Size: 4549136
+MD5sum: 252a3d303413a1bf8f6354f22f1825b4
+SHA1: 8e9a625788a21d2f5b7bf30b01679f04bea1ee1b
+SHA256: d54746332ed879ae145c7187eda1efd1d8fd6d14decca8d840491cf78b15a490
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_filters_butterworth/#jazzy
 Description: Butterworth frequency filter plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-filters-car
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 105
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-filters
-Filename: ./ros-jazzy-ros2neuro-filters-car_0.1.0-0noble_amd64.deb
-Size: 19450
-MD5sum: 2bf39b8891047614a8d0b22d8390bb1f
-SHA1: f93a7d040eac0553b26105cc67403731871c3612
-SHA256: 96e0a642ab1bd28f8a778d120ae352703f47a65e9e3fa63f8bf5a81ad00b59e8
+Filename: ./ros-jazzy-ros2neuro-filters-car_0.2.0-0noble_amd64.deb
+Size: 19438
+MD5sum: 46ad5c1eb1bf02fcca59b7672228caa3
+SHA1: 0a6d7368984c10477a3986e063e823eea830f10c
+SHA256: f16dc6bba61f6b77ccec21c329ac1ef3e04505a89e32f9b46845e185208bfd27
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_filters_car/#jazzy
 Description: CAR spatial filter plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-filters-dc
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 105
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-filters
-Filename: ./ros-jazzy-ros2neuro-filters-dc_0.1.0-0noble_amd64.deb
-Size: 19472
-MD5sum: 2d37fa42d12ded11012ed4b76a7792dd
-SHA1: e82eb8903c898d503cb2674599de8cd54ea2275f
-SHA256: e70fa6313281f4fba153f4302dcfd3336e518c2f8362c9c39411aaaf4d11108f
+Filename: ./ros-jazzy-ros2neuro-filters-dc_0.2.0-0noble_amd64.deb
+Size: 19468
+MD5sum: 4bba66f1163cd55500d5d870e9fd3b06
+SHA1: 151db2b004b40dd7f020620ebaf2498a0e3a2000
+SHA256: a52a0a968adb1f05eb63776e225f0f8c02b906b4d14965a119536f270f1c6a23
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_filters_dc/#jazzy
 Description: DC (mean removal) temporal filter plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-filters-flattop
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 109
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-filters
-Filename: ./ros-jazzy-ros2neuro-filters-flattop_0.1.0-0noble_amd64.deb
-Size: 20296
-MD5sum: ee7e591f2491503951e95c758946db59
-SHA1: 4f7bf9948e372eccc5c4a4a2b1a401ba368b29fd
-SHA256: dff80b1cfb9318cafe11972a93a815b4a7e60ebe41aea5a93e32a967d780216c
+Filename: ./ros-jazzy-ros2neuro-filters-flattop_0.2.0-0noble_amd64.deb
+Size: 20250
+MD5sum: c023700e5cee443c565070143a41300e
+SHA1: ca84d60ff6424ec585ea169d3a9c0dc20242f2ba
+SHA256: 089f84e7a6b62d10b83f3d22eec0dc53f4faa285d2dcf84cb42288b113301d34
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_filters_flattop/#jazzy
 Description: Flattop window filter plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-filters-hamming
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 109
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-filters
-Filename: ./ros-jazzy-ros2neuro-filters-hamming_0.1.0-0noble_amd64.deb
-Size: 19974
-MD5sum: ff7da6a7e0f41dad367cc7d99fb3775a
-SHA1: 826115a69cdfa2c74f9135dba59a53c3906583b9
-SHA256: 2f2f76f6bfc907d54dd42ea79c7298c8d834e326d60d72e851b4f57b4c6200aa
+Filename: ./ros-jazzy-ros2neuro-filters-hamming_0.2.0-0noble_amd64.deb
+Size: 19958
+MD5sum: c984c0f1e97e77e0357edc866a772e09
+SHA1: 06c1f1d2c6f4d70ed5ce1281147b1495763ba39e
+SHA256: a2b815396c9a9a7f3542240451b2606c38d40de6e639ad9579cbf51a59832369
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_filters_hamming/#jazzy
 Description: Hamming window filter plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-filters-hann
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 109
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-filters
-Filename: ./ros-jazzy-ros2neuro-filters-hann_0.1.0-0noble_amd64.deb
-Size: 19932
-MD5sum: 070b419087a2fdbf54a5c241e527171e
-SHA1: b9152221dde08f8e4b44a8534472c0ea88d4301b
-SHA256: cc8c9e8958b778bfed47e3ef4e34ae6d71cb848195a42b263f4996ce0b7335d1
+Filename: ./ros-jazzy-ros2neuro-filters-hann_0.2.0-0noble_amd64.deb
+Size: 19918
+MD5sum: fad2a17c9b4b66852db5c14e8856aaf6
+SHA1: 17df93b77b73c265816acf91f8836237974a8ce0
+SHA256: 8525383fe8f6209902a12fc72183cb69e82c4375eefbe98d93fdafd9ef770d81
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_filters_hann/#jazzy
 Description: Hann window filter plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-filters-laplacian
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
-Installed-Size: 146
+Installed-Size: 156
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-filters
-Filename: ./ros-jazzy-ros2neuro-filters-laplacian_0.1.0-0noble_amd64.deb
-Size: 38084
-MD5sum: c625e2a8f60fac87622d2a944f214924
-SHA1: 11172bf509e30e7bbae046cebaf8b7111e4eecf6
-SHA256: be4c6ae2961722c49a74f35f3d54866c855503c2a67b1c8ce13cf0af6246929f
+Filename: ./ros-jazzy-ros2neuro-filters-laplacian_0.2.0-0noble_amd64.deb
+Size: 39580
+MD5sum: 683c313883b0c4f5b8ef7c5b936d422c
+SHA1: cba7db97ea0c106fce6d020e806d57c795947cfd
+SHA256: 6aaad4c7814c0deedfabab0fc33a739e7c25ca58b0e3b30fd7db76770c7c089d
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_filters_laplacian/#jazzy
 Description: Laplacian spatial filter plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-full
-Version: 0.1.0-0noble
+Version: 0.3.0-0noble
 Architecture: amd64
 Maintainer: "Paolo Forin" <forin.paolo98@gmail.com>
-Installed-Size: 43
-Depends: ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-acquisition-dummy, ros-jazzy-ros2neuro-acquisition-eegdev, ros-jazzy-ros2neuro-acquisition-lsl, ros-jazzy-ros2neuro-acquisition-xdf, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-decoder-converters, ros-jazzy-ros2neuro-decoder-gaussian, ros-jazzy-ros2neuro-decoder-lda, ros-jazzy-ros2neuro-decoder-py, ros-jazzy-ros2neuro-decoder-qda, ros-jazzy-ros2neuro-decoder-svm, ros-jazzy-ros2neuro-devel-test, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-filters, ros-jazzy-ros2neuro-filters-blackman, ros-jazzy-ros2neuro-filters-butterworth, ros-jazzy-ros2neuro-filters-car, ros-jazzy-ros2neuro-filters-dc, ros-jazzy-ros2neuro-filters-flattop, ros-jazzy-ros2neuro-filters-hamming, ros-jazzy-ros2neuro-filters-hann, ros-jazzy-ros2neuro-filters-laplacian, ros-jazzy-ros2neuro-integrator, ros-jazzy-ros2neuro-integrator-buffer, ros-jazzy-ros2neuro-integrator-exponential, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-manager-asynchronous, ros-jazzy-ros2neuro-manager-synchronous, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-processing-buffer, ros-jazzy-ros2neuro-processing-spectral, ros-jazzy-ros2neuro-recorder, ros-jazzy-ros2neuro-recorder-xdf, ros-jazzy-ros2neuro-visualizer
-Filename: ./ros-jazzy-ros2neuro-full_0.1.0-0noble_amd64.deb
-Size: 5684
-MD5sum: 7863f3875423c001752e6ed2c24d8726
-SHA1: d480276f517045857acca73d20bca815c0c33b61
-SHA256: db0f3aa9d113bd924939a4119cd9936d8a036642791561438cbc99f6d208a726
+Installed-Size: 45
+Depends: ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-acquisition-antneuro, ros-jazzy-ros2neuro-acquisition-dummy, ros-jazzy-ros2neuro-acquisition-eegdev, ros-jazzy-ros2neuro-acquisition-gusbamp, ros-jazzy-ros2neuro-acquisition-lsl, ros-jazzy-ros2neuro-acquisition-xdf, ros-jazzy-ros2neuro-control, ros-jazzy-ros2neuro-control-feedback, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-decoder-braindecode, ros-jazzy-ros2neuro-decoder-converters, ros-jazzy-ros2neuro-decoder-gaussian, ros-jazzy-ros2neuro-decoder-lda, ros-jazzy-ros2neuro-decoder-qda, ros-jazzy-ros2neuro-decoder-sklearn, ros-jazzy-ros2neuro-decoder-svm, ros-jazzy-ros2neuro-devel-test, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-filters, ros-jazzy-ros2neuro-filters-blackman, ros-jazzy-ros2neuro-filters-butterworth, ros-jazzy-ros2neuro-filters-car, ros-jazzy-ros2neuro-filters-dc, ros-jazzy-ros2neuro-filters-flattop, ros-jazzy-ros2neuro-filters-hamming, ros-jazzy-ros2neuro-filters-hann, ros-jazzy-ros2neuro-filters-laplacian, ros-jazzy-ros2neuro-integrator, ros-jazzy-ros2neuro-integrator-buffer, ros-jazzy-ros2neuro-integrator-exponential, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-manager-asynchronous, ros-jazzy-ros2neuro-manager-synchronous, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-processing, ros-jazzy-ros2neuro-processing-buffer, ros-jazzy-ros2neuro-processing-fbcsp, ros-jazzy-ros2neuro-processing-spectral, ros-jazzy-ros2neuro-recorder, ros-jazzy-ros2neuro-recorder-xdf, ros-jazzy-ros2neuro-visualizer
+Filename: ./ros-jazzy-ros2neuro-full_0.3.0-0noble_amd64.deb
+Size: 5876
+MD5sum: bf3fca53e863b30bb88cc8b3e3038f10
+SHA1: 17498eb3ea76526c2be728b1836eca3ca4bf3bb3
+SHA256: 7772a536554e036fd81d8a70a73663af3b822542b96c8c8a1a630ad542e96b8a
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_full/#jazzy
-Description: Metapackage that installs the whole ros2neuro stack, except the plugins that need proprietary SDKs (ANT Neuro, g.tec).
+Description: Metapackage that installs the whole ros2neuro stack, including the plugins of the ANT Neuro and g.tec amplifiers: they load the manufacturer SDK at run time and say what is missing when the amplifier is opened.
 
 Package: ros-jazzy-ros2neuro-integrator
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 1070
+Installed-Size: 1042
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs, ros-jazzy-std-srvs
-Filename: ./ros-jazzy-ros2neuro-integrator_0.1.0-0noble_amd64.deb
-Size: 230340
-MD5sum: c051e2fc355324b49871a5ea6f0bda55
-SHA1: 1b22d4eda6a57312fb66612ab504cebbffdd0b85
-SHA256: 63693a2aa22f31458aa766cea08ebc368a7be321adc9616b158155697770033d
+Filename: ./ros-jazzy-ros2neuro-integrator_0.2.0-0noble_amd64.deb
+Size: 224472
+MD5sum: c30c723e984ea81c06a67077ff2fd893
+SHA1: beb03ea684a8f2037f04e98cf9072063f9ecfeb9
+SHA256: da93434db17e3d042bac8c089d5c332fb724062d0310f1ad86b01e00694fc41b
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_integrator/#jazzy
-Description: Plugin-based control integration interfaces and runtime node for ros2neuro.
+Description: Evidence accumulation for ros2neuro: integrator node and plugin interface (NeuroPrediction in, integrated NeuroPrediction out, reset service).
 
 Package: ros-jazzy-ros2neuro-integrator-buffer
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Paolo" <forin.paolo98@gmail.com>
 Installed-Size: 116
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-integrator, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-integrator-buffer_0.1.0-0noble_amd64.deb
-Size: 24820
-MD5sum: b99f4057f2d7a3f21d9a8a77cd74ea36
-SHA1: 0bf9d30e45a576c09924443a3e42ce9988b1e1b1
-SHA256: c87a33f1b3663c1c968327a811c33ae0fb1e55bcf8b4791ec239a7cc031f8eff
+Filename: ./ros-jazzy-ros2neuro-integrator-buffer_0.2.0-0noble_amd64.deb
+Size: 25274
+MD5sum: 2af72c9e7837efa4e52195b35175c8e7
+SHA1: e51a5c1ef00d5b54ae77f2f1a2b0e16d03ddae5c
+SHA256: 76264ecbaed218327bf397238cc725a531a1670fa2216cec0d7c5222880d4cd5
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_integrator_buffer/#jazzy
 Description: Per-class accumulator buffer integrator plugin for ros2neuro_integrator (ROS2 port of rosneuro_integrator_buffer).
 
 Package: ros-jazzy-ros2neuro-integrator-exponential
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
 Installed-Size: 118
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-integrator, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-integrator-exponential_0.1.0-0noble_amd64.deb
-Size: 23966
-MD5sum: 175de002d511f20dac8385661f568c74
-SHA1: 9edbf3d93aaf195d805042798070a8a7887ad5ed
-SHA256: ee86f9557711695d656f92375b93d257f93d4606f64614c782d1fa8dbc92eeb5
+Filename: ./ros-jazzy-ros2neuro-integrator-exponential_0.2.0-0noble_amd64.deb
+Size: 23956
+MD5sum: c0c1870b4a2ce3204a76ee33a35aa27a
+SHA1: 2c0cb165cb48c093296334f6c1aec4c8195749a3
+SHA256: fa5c38b6d197af604c5eb73c04fa7d418ad3905cf116f659c765b8f4607294c3
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_integrator_exponential/#jazzy
 Description: Exponential integrator plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-manager
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 1115
+Installed-Size: 766
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-builtin-interfaces, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs, ros-jazzy-std-srvs
-Filename: ./ros-jazzy-ros2neuro-manager_0.1.0-0noble_amd64.deb
-Size: 254696
-MD5sum: b42ac1e4ddde56bc6ebe0c49f4e3376c
-SHA1: 9fb9f287710925caca77752eb19b49c8a6d2f28d
-SHA256: 7c1235d36e4b09e2734ecffdf10da0c3a346047b3e46caef61ce185488c02e1d
+Filename: ./ros-jazzy-ros2neuro-manager_0.2.0-0noble_amd64.deb
+Size: 194046
+MD5sum: eff245072d16a3f474b2cea402599a8c
+SHA1: 4742ad59fad5de1d5ce1ebca0ba9f70ea7b34ac3
+SHA256: c78f3ec4db6b0f5139d2f49a5c2811b8a45b663a7d07b81c29040be843c85f35
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_manager/#jazzy
-Description: Core of the protocol manager for ros2neuro: code catalog, fields mapping, normalization, flow towards the feedback, integrator reset handling and the plugin interface.
+Description: Protocol manager for ros2neuro: node and plugin interface that run the trials of an experiment and write their phases on the event bus.
 
 Package: ros-jazzy-ros2neuro-manager-asynchronous
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 112
-Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-manager
-Filename: ./ros-jazzy-ros2neuro-manager-asynchronous_0.1.0-0noble_amd64.deb
-Size: 21072
-MD5sum: 7dc75e618048a5fc611e1dc70ce3e7a1
-SHA1: 39a29352b050df6eb77b8b37602819850d0939aa
-SHA256: b85b3482f1b1274bb3c8008119596e9bf5e7884327ca26ffef0b19fb5ee14443
+Installed-Size: 105
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-msgs
+Filename: ./ros-jazzy-ros2neuro-manager-asynchronous_0.2.0-0noble_amd64.deb
+Size: 18780
+MD5sum: d3540e095ad6264a6bc83b4e2d4017c1
+SHA1: 2fb991636daa8957c036f890659125b2063e15f7
+SHA256: ae8b11834bf20b53cf579ce9ed6271555bebfcc1567149dec811f09b0dd4682a
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_manager_asynchronous/#jazzy
-Description: Continuous-control plugin for ros2neuro_manager: resets the integrator when a class reaches its threshold.
+Description: Manager plugin for continuous control (no trials) for ros2neuro_manager: it writes no events; thresholds and resets are handled by ros2neuro_control_feedback.
 
 Package: ros-jazzy-ros2neuro-manager-synchronous
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 302
-Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-manager, ros-jazzy-std-msgs
-Filename: ./ros-jazzy-ros2neuro-manager-synchronous_0.1.0-0noble_amd64.deb
-Size: 81676
-MD5sum: 2bad61da1f29f02a1816a60fdc71ab85
-SHA1: 536a233ab55470675de6abebb9a55321f78a1999
-SHA256: a591e26df6fd81d70c616dabe912c20a132645bc04295238b6bc70ff0a79710d
+Installed-Size: 247
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-msgs, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-ros2neuro-manager-synchronous_0.2.0-0noble_amd64.deb
+Size: 67628
+MD5sum: 39aa6359d91f7f3282d487a3c4547946
+SHA1: fc06e81d07e02962ec9eb535aedfd3ad42e60309
+SHA256: 8c4a8df5590fd7042d4da61840b9a0eeddf9a34471a068a10dcd32aee1c105e7
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_manager_synchronous/#jazzy
-Description: Calibration / evaluation protocol plugin for ros2neuro_manager.
+Description: Manager plugin that runs the trials of a calibration or an evaluation (Start, Fixation, cue, continuous feedback, outcome) for ros2neuro_manager.
 
 Package: ros-jazzy-ros2neuro-msgs
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
 Installed-Size: 2323
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 11), ros-jazzy-fastcdr, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs
-Filename: ./ros-jazzy-ros2neuro-msgs_0.1.0-0noble_amd64.deb
-Size: 190696
-MD5sum: 9bb0aa91dbe766b244ea23a54d53d521
-SHA1: ee4c3d17a68361bbbc695c424d5a6b9467a607ea
-SHA256: b392e5d4ce02273be397f061ccbab7ddc1bfeda6d994553ce08899a098bbd361
+Filename: ./ros-jazzy-ros2neuro-msgs_0.2.0-0noble_amd64.deb
+Size: 190318
+MD5sum: fd0fc6b52d2c82e8b51c791c4d6c0f22
+SHA1: b3e5a3fb998df3e09390b46ec6f56c07efe347a6
+SHA256: cce4c465e99c3dff676b717c3229ee09993bb8748806048f45e31afb85c47ca3
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_msgs/#jazzy
 Description: ROS 2 interface package for ROS-Neuro.
  It defines the message API for multimodal neurophysiological acquisition streams, synchronized chunked runtime frames, static stream metadata, and neuro events.
 
+Package: ros-jazzy-ros2neuro-processing
+Version: 0.3.0-0noble
+Architecture: amd64
+Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
+Installed-Size: 1035
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs
+Filename: ./ros-jazzy-ros2neuro-processing_0.3.0-0noble_amd64.deb
+Size: 228078
+MD5sum: f0bbb6527c6825af54aa47ee251e3819
+SHA1: c6b5e42cc1706a8f36a53e346d3583c4b7cb48ce
+SHA256: 742a2c88c0d3d63e98c6a681e16b6a0d82c1ce397980604ed6a35710cde260eb
+Section: misc
+Priority: optional
+Homepage: https://index.ros.org/p/ros2neuro_processing/#jazzy
+Description: Processing stage of ros2neuro: host node and plugin interface (NeuroFrame or NeuroFeature in, NeuroFeature out).
+
 Package: ros-jazzy-ros2neuro-processing-buffer
-Version: 0.1.0-0noble
+Version: 0.3.0-0noble
 Architecture: amd64
 Maintainer: "curtaz" <tommasocortecchia@gmail.com>
-Installed-Size: 514
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-processing-buffer_0.1.0-0noble_amd64.deb
-Size: 113692
-MD5sum: bb3675033a606a26766c30992cf6b0db
-SHA1: 5e628a9eb2813c41b2b4e76a00483243036419e3
-SHA256: 60e1d406b7e6459169a0903eb6e1b74cad4c11e2dc2f9f016ea5e13533ad8b1c
+Installed-Size: 117
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-processing
+Filename: ./ros-jazzy-ros2neuro-processing-buffer_0.3.0-0noble_amd64.deb
+Size: 26020
+MD5sum: 4f3b7f5f0dc56b995ae03b6154ec54f9
+SHA1: d4865025baa982ee4e6e2b4d0b7ee39896b5222d
+SHA256: 3a442e77f76d1170b828bd6e951f578d06c4ca0f47ee330a5a1f8b217cbebcbd
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_processing_buffer/#jazzy
-Description: Sliding-window buffer node: publishes the last N filtered samples as a NeuroFeature time series
+Description: Sliding-window buffer plugin of ros2neuro_processing: publishes the last N samples of a sensor as a NeuroFeature time series
 
-Package: ros-jazzy-ros2neuro-processing-spectral
-Version: 0.1.1-0noble
+Package: ros-jazzy-ros2neuro-processing-fbcsp
+Version: 0.3.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
-Installed-Size: 772
-Depends: libc6 (>= 2.34), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-ament-index-python, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-filters-blackman, ros-jazzy-ros2neuro-filters-flattop, ros-jazzy-ros2neuro-filters-hamming, ros-jazzy-ros2neuro-filters-hann, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-processing-spectral_0.1.1-0noble_amd64.deb
-Size: 164534
-MD5sum: 27e24545a95ea023bd826e0033fa703f
-SHA1: 3f895dc55e6b489dd6bc0e4187c9e2c9e1e58f99
-SHA256: 34b4debfc5041e4127444c0fa24b8da741e567efbd6220bdcef177b9e2ddd226
+Installed-Size: 157
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-processing
+Filename: ./ros-jazzy-ros2neuro-processing-fbcsp_0.3.0-0noble_amd64.deb
+Size: 43186
+MD5sum: ae66f7fef5864c538031e9e1b6c7e8d3
+SHA1: 12acc99f45fbc228056ebb720c7be81f7524a6c7
+SHA256: f324a41f6830ac5cdd194da08f021b3b4038e2939598c4c41c57da4d4ea08bcf
+Section: misc
+Priority: optional
+Homepage: https://index.ros.org/p/ros2neuro_processing_fbcsp/#jazzy
+Description: Filter-bank CSP (FBCSP) plugin of ros2neuro_processing: causal band-pass bank, CSP projection and log-variance features.
+
+Package: ros-jazzy-ros2neuro-processing-spectral
+Version: 0.3.0-0noble
+Architecture: amd64
+Maintainer: "ltonin" <luca.tonin@unipd.it>
+Installed-Size: 243
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-filters-blackman, ros-jazzy-ros2neuro-filters-flattop, ros-jazzy-ros2neuro-filters-hamming, ros-jazzy-ros2neuro-filters-hann, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-processing
+Filename: ./ros-jazzy-ros2neuro-processing-spectral_0.3.0-0noble_amd64.deb
+Size: 61088
+MD5sum: 9f2de97e2c4944e59be2ef47d4a4aa22
+SHA1: afed28b5b2856636f028c59370416a4fe6ccb559
+SHA256: 87dbe25030b36d6c6c52cf1721eada9db0a08725dcc750e4885c876518eb0cde
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_processing_spectral/#jazzy
-Description: Spectral processing utilities and ROS2 nodes for ros2neuro.
+Description: Spectral processing plugins (FFT, Welch, Spectrogram) of ros2neuro_processing.
 
 Package: ros-jazzy-ros2neuro-recorder
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 1210
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-recorder_0.1.0-0noble_amd64.deb
-Size: 231738
-MD5sum: 78d4bf93b70912a49bf8925a42662d0e
-SHA1: c011ab15de999f5f814cd97be183c0e97b0a5089
-SHA256: 7e69021e23a51e9a15f96079e690a576be5c8c5c1bfcac158e54990c4dd138ab
+Filename: ./ros-jazzy-ros2neuro-recorder_0.2.0-0noble_amd64.deb
+Size: 231714
+MD5sum: ff59af75d67a3ac594436b227e556754
+SHA1: 75be3e1361045fda2bae05e5940fc38214547f36
+SHA256: f886f65389cf233f55510b76106a4154d5e59da4528591a7371a8483ee845f3f
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_recorder/#jazzy
 Description: Core recorder node and recorder plugin interface for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-recorder-xdf
-Version: 0.1.0-0noble
+Version: 0.2.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
-Installed-Size: 189
+Installed-Size: 190
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libxdffileio0t64 (>= 0.0), ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-recorder
-Filename: ./ros-jazzy-ros2neuro-recorder-xdf_0.1.0-0noble_amd64.deb
-Size: 45344
-MD5sum: 91372adc7331cae72b80419d8072eaf4
-SHA1: 52351f6ba147d9ffa7336c6ef3a0d1b041540126
-SHA256: 3bb3e7d4d9673988b9140f6cd1207189c2a487c66a3bdc08da0ee0ce8e23aac3
+Filename: ./ros-jazzy-ros2neuro-recorder-xdf_0.2.0-0noble_amd64.deb
+Size: 45722
+MD5sum: 50aaf8f422a9bebc17f9cc36de324eeb
+SHA1: 8912846f0a762da1aebcdd0e727f1b97c3f554d3
+SHA256: d993824ffe44924c53cd5fe915adb796a0ed0aae16297a05a3a1f5d64d6752bc
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_recorder_xdf/#jazzy
 Description: XDF/GDF/BDF recorder plugin for ros2neuro based on xdffileio.
 
 Package: ros-jazzy-ros2neuro-visualizer
-Version: 0.1.0-0noble
+Version: 0.3.0-0noble
 Architecture: amd64
 Maintainer: "ltonin" <luca.tonin@unipd.it>
 Installed-Size: 1117
 Depends: libc6 (>= 2.34), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5widgets5t64 (>= 5.14.1), librtfilter1 (>= 1.0), libstdc++6 (>= 13.1), ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-data, ros-jazzy-ros2neuro-filters, ros-jazzy-ros2neuro-filters-butterworth, ros-jazzy-ros2neuro-filters-car, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-processing-spectral
-Filename: ./ros-jazzy-ros2neuro-visualizer_0.1.0-0noble_amd64.deb
-Size: 238860
-MD5sum: 286a30d0d93332b22f9532f45b5ced07
-SHA1: 3ba58d0b6f88f3394003e9eea1c8f322e004996d
-SHA256: 5674276f3fdcdb9f56689d2cd0bcef9f414861af6b67a89637c0574611bca7ff
+Filename: ./ros-jazzy-ros2neuro-visualizer_0.3.0-0noble_amd64.deb
+Size: 238852
+MD5sum: 7db0d85deb355c216d6ff37f010e4fd8
+SHA1: 8099af49f467d5627e1413a26ed36ce6b17f1b5a
+SHA256: 7517e14ae726a716b7eb321e63c8e8e83fd198d3604fd79ce0389a09e29d86f5
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_visualizer/#jazzy

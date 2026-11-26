@@ -40,8 +40,9 @@ sudo apt update
 sudo apt install ros-jazzy-ros2neuro-full
 ```
 
-`ros-jazzy-ros2neuro-full` installs everything **except** the acquisition plugins that need a proprietary SDK
-(`ros2neuro_acquisition_antneuro`, `ros2neuro_acquisition_gusbamp`), which must be built from source.
+`ros-jazzy-ros2neuro-full` installs everything, **including** the acquisition plugins of the amplifiers that need a proprietary SDK
+(`ros2neuro_acquisition_antneuro`, `ros2neuro_acquisition_gusbamp`): they contain none of the SDK, which is loaded at run time (see
+[Amplifiers with a proprietary SDK](#amplifiers-with-a-proprietary-sdk)).
 Single packages can be installed on their own, e.g. `sudo apt install ros-jazzy-ros2neuro-filters`.
 
 ### 4. (Optional) rosdep keys
@@ -69,23 +70,57 @@ source /opt/ros/jazzy/setup.bash
 ros2 launch ros2neuro_acquisition_dummy dummy_acquisition.launch.py
 
 # whole chain on a recorded GDF, with the feedback window: the wheel or the bars
-ros2 launch ros2neuro_devel_test gaussian_wheel.launch.xml protocol:=calibration record:=false
-ros2 launch ros2neuro_devel_test gaussian_bars.launch.xml  protocol:=calibration record:=false
+ros2 launch ros2neuro_devel_test feedback_wheel.launch.py      # the wheel (2 classes)
+ros2 launch ros2neuro_devel_test feedback_bars4.launch.py      # the bars with 4 classes
 ```
 
-`protocol` is `calibration`, `evaluation` (default) or `control`. `record:=false` skips the recorder: by default the
-launchers write the GDF in a folder inside the installation prefix, which a normal user cannot write; to record, pass a
-folder of yours with `recordings_dir:=$HOME/recordings`. If the window flickers or does not open, try
+The protocol (`calibration`, `evaluation` (default) or `control`) is the constant `PROTOCOL` at the top of the launcher file. These launchers do not record the session. If the window flickers or does not open, try
 `LIBGL_ALWAYS_SOFTWARE=1` in front of the command. The session ends by itself when the protocol is over.
 
-More launchers (QDA, EEGNet, 4 classes, with the rest class, ...) are described in the README of
+The tests of every stage (GDF replay checked against MATLAB) and the 4-bar pipeline are described in the README of
 [ros2neuro_devel_test](https://github.com/ros2neuro/ros2neuro_devel_test).
 
 ### Not in apt
 
-`ros2neuro_decoder_py` (deep-learning models) needs `torch` and `braindecode`; install them with `pip` if you use it.
+Everything is in apt except the Python libraries of the two decoders that run Python models: `ros2neuro_decoder_sklearn` needs
+`scikit-learn` (the version the model was saved with; noble has 1.4, the example models need 1.9) and `skops`,
+`ros2neuro_decoder_braindecode` needs `torch` and `braindecode`. They are optional (the rest of the stack runs without them):
+
+```bash
+pip install --user --break-system-packages -r /opt/ros/jazzy/share/ros2neuro_decoder_sklearn/requirements.txt
+pip install --user --break-system-packages --extra-index-url https://download.pytorch.org/whl/cpu \
+    -r /opt/ros/jazzy/share/ros2neuro_decoder_braindecode/requirements.txt      # CPU torch; drop --extra-index-url for CUDA
+```
+
+The plugins run the system Python inside the decoder node, so the libraries must be visible to it (a virtual environment needs
+`PYTHONPATH`): details in the [installation page](https://ros2neuro.github.io/docs/installation/). The Docker image (below) has them
+already (`--build-arg PYTHON_DECODERS=0` leaves them out).
 `liblsl` (needed by `ros2neuro_acquisition_lsl`) is not in Ubuntu: this repository ships the upstream
 [sccn/liblsl](https://github.com/sccn/liblsl) package (MIT) and apt installs it automatically.
+
+## Amplifiers with a proprietary SDK
+
+`ros-jazzy-ros2neuro-full` installs the plugins of the **g.tec g.USBamp** and of the **ANT Neuro eego**. The manufacturer's SDK is **not** included (it cannot be redistributed):
+the plugins load it when the amplifier is opened, so they install and load on any computer and, **without the SDK, opening the amplifier fails with a clear message** and
+nothing else is affected (the dummy acquisition, LSL streams and GDF/BDF files work as usual). To use an amplifier, install its SDK and plug it in.
+
+| Amplifier | Package | SDK to install | Message without the SDK |
+|---|---|---|---|
+| g.tec g.USBamp | `ros-jazzy-ros2neuro-acquisition-gusbamp` | `libgusbampapi` (the runtime package of g.tec; tried with 1.24) | `Cannot open the gUSBamp amplifier: the g.USBamp SDK (libgusbampapi.so) was not found: install the g.tec driver (libgusbampapi) to use this amplifier` |
+| ANT Neuro eego | `ros-jazzy-ros2neuro-acquisition-antneuro` | `libeego-SDK.so` (the eego SDK; tried with 1.3.19) | `Cannot load eego SDK: libeego-SDK.so: cannot open shared object file` |
+
+```bash
+sudo apt install ros-jazzy-ros2neuro-full
+# install the SDK of your amplifier (the .deb of the manufacturer), plug the amplifier in, then
+ros2 launch ros2neuro_acquisition_gusbamp gusbamp_acquisition.launch.xml visualizer:=true       # g.USBamp
+ros2 launch ros2neuro_acquisition_antneuro eego_acquisition.launch.xml visualizer:=true         # eego
+```
+
+Both were tried in a clean Docker container, first without the SDK (the message above) and then with it (g.USBamp opened, configured and started; eego with its 64 channels in the
+visualizer): the procedure is in [`test/test-amplifiers.md`](test/test-amplifiers.md). The channels of the eego are chosen with `acquisition.sensors.eeg.labels` in the
+configuration file (`config:=...`); see the package.
+
+Inside Docker the amplifier must be passed to the container (`--device /dev/bus/usb`, with the amplifier plugged in **before** the container starts) and the SDK installed inside it.
 
 ## Docker
 
@@ -107,13 +142,13 @@ docker run -it --rm --name ros2neuro ros2neuro ros2 launch ros2neuro_acquisition
 docker exec -it ros2neuro bash -c 'source /opt/ros/jazzy/setup.bash && ros2 topic hz /acquisition/neurodata'   # ~16 Hz
 ```
 
-Run the whole chain on a recorded GDF and open the feedback window (the wheel; use `gaussian_bars` for the bars):
+Run the whole chain on a recorded GDF and open the feedback window (the wheel; use `feedback_bars4` for the bars):
 
 ```bash
 xhost +local:                                     # let the container open windows on your screen
 docker run -it --rm \
     -e DISPLAY=$DISPLAY -e LIBGL_ALWAYS_SOFTWARE=1 -v /tmp/.X11-unix:/tmp/.X11-unix --network host \
-    ros2neuro ros2 launch ros2neuro_devel_test gaussian_wheel.launch.xml protocol:=calibration record:=false
+    ros2neuro ros2 launch ros2neuro_devel_test feedback_wheel.launch.py
 xhost -local:                                     # when you are done
 ```
 
@@ -121,8 +156,6 @@ Notes:
 
 * `LIBGL_ALWAYS_SOFTWARE=1` draws with the CPU and works everywhere. With a GPU you can add `--device /dev/dri` and drop
   it; with NVIDIA and the NVIDIA Container Toolkit use `--gpus all -e NVIDIA_DRIVER_CAPABILITIES=graphics,utility`.
-* To keep the recordings, mount a folder and pass it to the launcher:
-  `-v $HOME/recordings:/home/ubuntu/recordings` and `record:=true recordings_dir:=/home/ubuntu/recordings`.
 * A real amplifier needs its device inside the container (`--device /dev/ttyUSB0`, ...); an LSL stream from another
   machine needs `--network host`. If Fast DDS complains about shared memory when nodes run in different containers,
   add `--ipc=host` to all of them.
@@ -143,7 +176,7 @@ distrobox enter ros2neuro_ppa
 # inside the container
 source /opt/ros/jazzy/setup.bash
 ros2 launch ros2neuro_acquisition_dummy dummy_acquisition.launch.py
-ros2 launch ros2neuro_devel_test gaussian_wheel.launch.xml protocol:=calibration record:=false
+ros2 launch ros2neuro_devel_test feedback_wheel.launch.py
 ```
 
 A "problem setting up the user ... trying manual addition" message on the first start is normal with older Distrobox

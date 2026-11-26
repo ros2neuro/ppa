@@ -6,7 +6,7 @@
 #
 # Runs in a throw-away podman container, nothing is installed on the host.
 # After the install it starts (1) the dummy acquisition and (2) the neurodraw wheel feedback
-# (devel_test gaussian_wheel, calibration) under xvfb with software OpenGL.
+# (devel_test feedback_wheel) under xvfb with software OpenGL.
 set -euo pipefail
 PPA=$(cd "$(dirname "$0")/.." && pwd)
 
@@ -38,7 +38,7 @@ timeout 6 ros2 launch ros2neuro_acquisition_dummy dummy_acquisition.launch.py 2>
 echo "== 2) wheel feedback (xvfb, software GL)"
 export LIBGL_ALWAYS_SOFTWARE=1
 timeout 40 xvfb-run -a -s "-screen 0 1280x720x24" \
-    ros2 launch ros2neuro_devel_test gaussian_wheel.launch.xml protocol:=calibration 2>&1 \
+    ros2 launch ros2neuro_devel_test feedback_wheel.launch.py 2>&1 \
     | grep -iE "error|fail|cannot|not found|exception|Loaded plugin|process started|feedback" | head -40 || true
 echo "== done"
 EOF

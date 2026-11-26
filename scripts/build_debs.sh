@@ -8,10 +8,11 @@ set -euo pipefail
 PPA=$(cd "$(dirname "$0")/.." && pwd)
 SRC=$(dirname "$PPA")
 IMAGE="${IMAGE:-docker.io/osrf/ros:jazzy-desktop}"
+OUT_DIR="${OUT_DIR:-$PPA/ubuntu}"          # where the .deb are written (and the existing ones read)
 
 podman run --rm \
     -v "$SRC":/src:ro \
     -v "$PPA":/ppa \
-    -v "$PPA/ubuntu":/out \
+    -v "$OUT_DIR":/out \
     -e ONLY="${ONLY:-}" -e FORCE="${FORCE:-}" -e NEURODRAW_COMMIT="${NEURODRAW_COMMIT:-c47aa42}" \
     "$IMAGE" bash /ppa/scripts/build_in_container.sh

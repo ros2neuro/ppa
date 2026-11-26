@@ -6,6 +6,14 @@ ros2neuro_acquisition:
   ubuntu:
     noble: [ros-jazzy-ros2neuro-acquisition]
 
+ros2neuro_acquisition_antneuro:
+  ubuntu:
+    noble: [ros-jazzy-ros2neuro-acquisition-antneuro]
+
+ros2neuro_acquisition_gusbamp:
+  ubuntu:
+    noble: [ros-jazzy-ros2neuro-acquisition-gusbamp]
+
 ros2neuro_acquisition_dummy:
   ubuntu:
     noble: [ros-jazzy-ros2neuro-acquisition-dummy]
@@ -41,10 +49,6 @@ ros2neuro_decoder_gaussian:
 ros2neuro_decoder_lda:
   ubuntu:
     noble: [ros-jazzy-ros2neuro-decoder-lda]
-
-ros2neuro_decoder_py:
-  ubuntu:
-    noble: [ros-jazzy-ros2neuro-decoder-py]
 
 ros2neuro_decoder_qda:
   ubuntu:
@@ -134,9 +138,17 @@ ros2neuro_msgs:
   ubuntu:
     noble: [ros-jazzy-ros2neuro-msgs]
 
+ros2neuro_processing:
+  ubuntu:
+    noble: [ros-jazzy-ros2neuro-processing]
+
 ros2neuro_processing_buffer:
   ubuntu:
     noble: [ros-jazzy-ros2neuro-processing-buffer]
+
+ros2neuro_processing_fbcsp:
+  ubuntu:
+    noble: [ros-jazzy-ros2neuro-processing-fbcsp]
 
 ros2neuro_processing_spectral:
   ubuntu:
@@ -171,7 +183,27 @@ eegdev:
   ubuntu:
     noble: [libeegdev-dev]
 
+eegdev-plugins-free:
+  ubuntu:
+    noble: [eegdev-plugins-free]
+
 # Only a test dependency of ros2neuro_acquisition_lsl (pip package, not in apt): nothing to install
 python3-pylsl:
   ubuntu:
     noble: []
+
+ros2neuro_control:
+  ubuntu:
+    noble: [ros-jazzy-ros2neuro-control]
+
+ros2neuro_control_feedback:
+  ubuntu:
+    noble: [ros-jazzy-ros2neuro-control-feedback]
+
+ros2neuro_decoder_sklearn:
+  ubuntu:
+    noble: [ros-jazzy-ros2neuro-decoder-sklearn]
+
+ros2neuro_decoder_braindecode:
+  ubuntu:
+    noble: [ros-jazzy-ros2neuro-decoder-braindecode]

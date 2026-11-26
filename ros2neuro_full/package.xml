@@ -2,8 +2,8 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>ros2neuro_full</name>
-  <version>0.1.0</version>
-  <description>Metapackage that installs the whole ros2neuro stack, except the plugins that need proprietary SDKs (ANT Neuro, g.tec).</description>
+  <version>0.3.0</version>
+  <description>Metapackage that installs the whole ros2neuro stack, including the plugins of the ANT Neuro and g.tec amplifiers: they load the manufacturer SDK at run time and say what is missing when the amplifier is opened.</description>
   <maintainer email="forin.paolo98@gmail.com">Paolo Forin</maintainer>
   <license>Apache-2.0</license>
 
@@ -14,6 +14,8 @@
   <exec_depend>ros2neuro_acquisition</exec_depend>
   <exec_depend>ros2neuro_acquisition_dummy</exec_depend>
   <exec_depend>ros2neuro_acquisition_eegdev</exec_depend>
+  <exec_depend>ros2neuro_acquisition_antneuro</exec_depend>
+  <exec_depend>ros2neuro_acquisition_gusbamp</exec_depend>
   <exec_depend>ros2neuro_acquisition_lsl</exec_depend>
   <exec_depend>ros2neuro_acquisition_xdf</exec_depend>
   <exec_depend>ros2neuro_filters</exec_depend>
@@ -25,7 +27,9 @@
   <exec_depend>ros2neuro_filters_hamming</exec_depend>
   <exec_depend>ros2neuro_filters_hann</exec_depend>
   <exec_depend>ros2neuro_filters_laplacian</exec_depend>
+  <exec_depend>ros2neuro_processing</exec_depend>
   <exec_depend>ros2neuro_processing_buffer</exec_depend>
+  <exec_depend>ros2neuro_processing_fbcsp</exec_depend>
   <exec_depend>ros2neuro_processing_spectral</exec_depend>
   <exec_depend>ros2neuro_decoder</exec_depend>
   <exec_depend>ros2neuro_decoder_converters</exec_depend>
@@ -33,7 +37,6 @@
   <exec_depend>ros2neuro_decoder_lda</exec_depend>
   <exec_depend>ros2neuro_decoder_qda</exec_depend>
   <exec_depend>ros2neuro_decoder_svm</exec_depend>
-  <exec_depend>ros2neuro_decoder_py</exec_depend>
   <exec_depend>ros2neuro_integrator</exec_depend>
   <exec_depend>ros2neuro_integrator_buffer</exec_depend>
   <exec_depend>ros2neuro_integrator_exponential</exec_depend>
@@ -47,6 +50,10 @@
   <exec_depend>ros2neuro_feedback_bar</exec_depend>
   <exec_depend>ros2neuro_feedback_wheel</exec_depend>
   <exec_depend>ros2neuro_devel_test</exec_depend>
+  <exec_depend>ros2neuro_control</exec_depend>
+  <exec_depend>ros2neuro_control_feedback</exec_depend>
+  <exec_depend>ros2neuro_decoder_sklearn</exec_depend>
+  <exec_depend>ros2neuro_decoder_braindecode</exec_depend>
 
   <export>
     <build_type>ament_cmake</build_type>

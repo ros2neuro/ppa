@@ -13,8 +13,9 @@ PPA=/ppa
 OUT=/out
 WORK=/work
 NEURODRAW_COMMIT="${NEURODRAW_COMMIT:-c47aa42}"
-# proprietary-SDK plugins are not distributed; neurodraw is built separately above (colcon sees it as a cmake package)
-EXCLUDE="ros2neuro_acquisition_antneuro ros2neuro_acquisition_gusbamp neurodraw"
+# neurodraw is built separately above (colcon sees it as a cmake package). The amplifier plugins with a proprietary SDK (antneuro, gusbamp) ARE built: they load the
+# SDK at run time (dlopen) and contain none of its code
+EXCLUDE="neurodraw"
 ONLY="${ONLY:-}"
 
 export DEBIAN_FRONTEND=noninteractive

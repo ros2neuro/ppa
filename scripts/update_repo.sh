@@ -6,7 +6,7 @@ PPA=$(cd "$(dirname "$0")/.." && pwd)
 export GNUPGHOME="${GNUPGHOME:-$HOME/.gnupg-ros2neuro}"
 KEY="${KEY:-ros2neuro PPA}"
 
-cd "$PPA/ubuntu"
+cd "${UBUNTU_DIR:-$PPA/ubuntu}"
 rm -f Packages Packages.gz Release Release.gpg InRelease
 dpkg-scanpackages --multiversion . /dev/null > Packages
 gzip -k -f Packages
