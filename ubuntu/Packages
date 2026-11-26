@@ -357,48 +357,48 @@ Homepage: https://index.ros.org/p/ros2neuro_devel_test/#jazzy
 Description: Development launch files and example assets for ros2neuro motor imagery loops, plus hardware-free launchers (GDF replay) to test the whole manager/feedback chain.
 
 Package: ros-jazzy-ros2neuro-feedback
-Version: 0.2.0-0noble
+Version: 0.2.1-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 1025
+Installed-Size: 1030
 Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-msgs
-Filename: ./ros-jazzy-ros2neuro-feedback_0.2.0-0noble_amd64.deb
-Size: 229140
-MD5sum: 3f0280d15e85623b5bcbec37b9f697e2
-SHA1: 66617bf1bb615e716fc99fcfa426de21b7d4bff6
-SHA256: f05ea61195fe65c08c9c73f1696d7a4e91bb1015c0cacc42b180c7377bb207f8
+Filename: ./ros-jazzy-ros2neuro-feedback_0.2.1-0noble_amd64.deb
+Size: 231040
+MD5sum: e2dcb23ea94faaeeac952f83db43bdc6
+SHA1: 189f756531acc3f7fd01b6a37cb208f1d8e08bd9
+SHA256: 5bb9a656fb3eaaa70176a9b53404e1d9a831d0533422e4b53a2b6f864d52f52b
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_feedback/#jazzy
 Description: Passive feedback core for ros2neuro: hears the event bus (phases of the trials, outcome) and the flow of ros2neuro_control_feedback (values and thresholds), and drives a drawing plugin.
 
 Package: ros-jazzy-ros2neuro-feedback-bar
-Version: 0.2.0-0noble
+Version: 0.2.1-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
 Installed-Size: 128
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libneurodraw2 (>= 2.0.0), libstdc++6 (>= 13.1), libneurodraw-dev, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback
-Filename: ./ros-jazzy-ros2neuro-feedback-bar_0.2.0-0noble_amd64.deb
-Size: 28978
-MD5sum: 0b263288509efb63e8713bae75b88a29
-SHA1: a9c3a1075d7dabefcf8028acb3b760f5c90eafb3
-SHA256: 5b0a5ad5f658901d016d8ddc4f4ceb38d977e3d0d5f224e3a52481bd1ba4fbe4
+Filename: ./ros-jazzy-ros2neuro-feedback-bar_0.2.1-0noble_amd64.deb
+Size: 28998
+MD5sum: 7bf47110d67fef06088acb3a80092191
+SHA1: 35bd9f75250be087668944ae1895bfa192282819
+SHA256: 6afb32a592cbde45262333b575a57f03b0e444028e57d2f654ab4202918d5987
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_feedback_bar/#jazzy
 Description: Bar drawing plugin (neurodraw only) for ros2neuro_feedback: one bar per classifier output.
 
 Package: ros-jazzy-ros2neuro-feedback-wheel
-Version: 0.2.0-0noble
+Version: 0.2.1-0noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 136
+Installed-Size: 157
 Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libneurodraw2 (>= 2.0.0), libstdc++6 (>= 13.1), libneurodraw-dev, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2neuro-feedback
-Filename: ./ros-jazzy-ros2neuro-feedback-wheel_0.2.0-0noble_amd64.deb
-Size: 29136
-MD5sum: 416543e9786241cbf50c5cb905c37a46
-SHA1: 91d37bd4808b2a47245af060c37e8cfe8e6ef9fa
-SHA256: 42d6264fa26dc59a79e084c781654b9ef1df84becaede50192445feb5c461cfd
+Filename: ./ros-jazzy-ros2neuro-feedback-wheel_0.2.1-0noble_amd64.deb
+Size: 35594
+MD5sum: e64edf5d431a473632f3b876c8c17693
+SHA1: 5336dc98cecfd5853082df92dc0265b877d9b698
+SHA256: 590b95263ebfef9ce82cacf0d03d09b7b25e9cee214290556522d23ebce585c8
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_feedback_wheel/#jazzy
