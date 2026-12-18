@@ -5,6 +5,8 @@
 # Mounts: /src = workspace src/ (read only), /ppa = this repo, /out = /ppa/ubuntu (output).
 # Env:    ONLY="pkg1 pkg2"  build only these ROS packages (default: all, see EXCLUDE)
 #         FORCE=1           rebuild even if the .deb already exists in /out
+#         EXTRA_EXCLUDE="a b" ROS packages to leave out of the PPA
+#         DEBIAN_INC=1      Debian revision of the packages built (0.3.0-1noble)
 #         NEURODRAW_COMMIT  commit of /src/neurodraw to package (default c47aa42 = main, v2.0.0)
 set -euo pipefail
 
@@ -15,7 +17,7 @@ WORK=/work
 NEURODRAW_COMMIT="${NEURODRAW_COMMIT:-c47aa42}"
 # neurodraw is built separately above (colcon sees it as a cmake package). The amplifier plugins with a proprietary SDK (antneuro, gusbamp) ARE built: they load the
 # SDK at run time (dlopen) and contain none of its code
-EXCLUDE="neurodraw"
+EXCLUDE="neurodraw ${EXTRA_EXCLUDE:-}"
 ONLY="${ONLY:-}"
 
 export DEBIAN_FRONTEND=noninteractive
@@ -67,7 +69,7 @@ build_ros_pkg() {
     local w="$WORK/$name"
     rm -rf "$w"; cp -a "$path" "$w"; rm -rf "$w/build" "$w/install" "$w/log" "$w/.git"
     ( cd "$w"
-      bloom-generate rosdebian --os-name ubuntu --os-version noble --ros-distro jazzy >/dev/null
+      bloom-generate rosdebian --os-name ubuntu --os-version noble --ros-distro jazzy --debian-inc "${DEBIAN_INC:-0}" >/dev/null
       fakeroot debian/rules binary >"$WORK/$name.log" 2>&1 ) \
       || { echo "FAILED: $name (log: $WORK/$name.log)"; tail -30 "$WORK/$name.log"; return 1; }
     local deb; deb=$(ls "$WORK"/ros-jazzy-"$(echo "$name" | tr _ -)"_*.deb)

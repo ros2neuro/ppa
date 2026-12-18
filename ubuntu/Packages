@@ -341,16 +341,16 @@ Homepage: https://index.ros.org/p/ros2neuro_decoder_svm/#jazzy
 Description: SVM decoder plugin for ros2neuro.
 
 Package: ros-jazzy-ros2neuro-devel-test
-Version: 0.3.0-0noble
+Version: 0.3.0-1noble
 Architecture: amd64
 Maintainer: "Luca Tonin" <luca.tonin@unipd.it>
-Installed-Size: 16875
+Installed-Size: 29383
 Depends: ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-launch-xml, ros-jazzy-rclpy, ros-jazzy-ros2launch, ros-jazzy-ros2neuro-acquisition, ros-jazzy-ros2neuro-acquisition-xdf, ros-jazzy-ros2neuro-control, ros-jazzy-ros2neuro-control-feedback, ros-jazzy-ros2neuro-decoder, ros-jazzy-ros2neuro-decoder-braindecode, ros-jazzy-ros2neuro-decoder-gaussian, ros-jazzy-ros2neuro-decoder-lda, ros-jazzy-ros2neuro-decoder-qda, ros-jazzy-ros2neuro-decoder-sklearn, ros-jazzy-ros2neuro-feedback, ros-jazzy-ros2neuro-feedback-bar, ros-jazzy-ros2neuro-feedback-wheel, ros-jazzy-ros2neuro-filters, ros-jazzy-ros2neuro-filters-blackman, ros-jazzy-ros2neuro-filters-butterworth, ros-jazzy-ros2neuro-filters-car, ros-jazzy-ros2neuro-filters-dc, ros-jazzy-ros2neuro-filters-flattop, ros-jazzy-ros2neuro-filters-hamming, ros-jazzy-ros2neuro-filters-hann, ros-jazzy-ros2neuro-filters-laplacian, ros-jazzy-ros2neuro-integrator, ros-jazzy-ros2neuro-integrator-buffer, ros-jazzy-ros2neuro-integrator-exponential, ros-jazzy-ros2neuro-manager, ros-jazzy-ros2neuro-manager-asynchronous, ros-jazzy-ros2neuro-manager-synchronous, ros-jazzy-ros2neuro-msgs, ros-jazzy-ros2neuro-processing, ros-jazzy-ros2neuro-processing-buffer, ros-jazzy-ros2neuro-processing-fbcsp, ros-jazzy-ros2neuro-processing-spectral, ros-jazzy-ros2neuro-recorder, ros-jazzy-ros2neuro-recorder-xdf, ros-jazzy-ros2neuro-visualizer
-Filename: ./ros-jazzy-ros2neuro-devel-test_0.3.0-0noble_amd64.deb
-Size: 14085670
-MD5sum: 0cc587308652cb716bcd80612dc5acfa
-SHA1: db40ecf156e12166d93af4e9c090940468fe40e0
-SHA256: 745c9ada194dcb12c7f9ff58890efbe3dde9aeae6548ed95306e340b9aeff44e
+Filename: ./ros-jazzy-ros2neuro-devel-test_0.3.0-1noble_amd64.deb
+Size: 25112484
+MD5sum: a09bf87d51a8323c6a36cbbe7a69d90d
+SHA1: 60030c172aee4a0d22e4d62ed494810760c913c9
+SHA256: 698f84b7e0e87769c20df98f99f6ba0848c828b747d1755844727aa129e00205
 Section: misc
 Priority: optional
 Homepage: https://index.ros.org/p/ros2neuro_devel_test/#jazzy

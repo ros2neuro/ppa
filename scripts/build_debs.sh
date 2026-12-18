@@ -15,4 +15,5 @@ podman run --rm \
     -v "$PPA":/ppa \
     -v "$OUT_DIR":/out \
     -e ONLY="${ONLY:-}" -e FORCE="${FORCE:-}" -e NEURODRAW_COMMIT="${NEURODRAW_COMMIT:-c47aa42}" \
+    -e EXTRA_EXCLUDE="${EXTRA_EXCLUDE:-}" -e DEBIAN_INC="${DEBIAN_INC:-0}" \
     "$IMAGE" bash /ppa/scripts/build_in_container.sh
